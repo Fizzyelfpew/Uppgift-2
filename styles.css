@@ -1,0 +1,13 @@
+
+html{background-color: lightgreen;}
+html{text-align: center;}
+h1{
+    color: tomato;
+    background-color: lightblue;
+}
+h2{
+    color: lightgreen; 
+    background-color: purple;
+}
+p{color: purple;}
+/* p{font-weight: bold;} */
